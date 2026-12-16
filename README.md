@@ -7,6 +7,8 @@
 <p align="center">
   <a href="https://stoff.dev">stoff.dev</a>
   ·
+  <a href="https://site.stoff.dev">site.stoff.dev</a>
+  ·
   <a href="https://github.com/Stoffberg?tab=repositories">repositories</a>
 </p>
 
